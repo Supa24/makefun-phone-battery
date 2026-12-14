@@ -1,5 +1,6 @@
 import os
 
+# The battery's verdict, delivered at its last 3%.
 LINE = (
     "At 100% I'm your best friend; at 3% I'm the villain "
     "in your story."
